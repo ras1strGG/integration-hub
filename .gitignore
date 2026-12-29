@@ -1,0 +1,22 @@
+# Binaries
+/bin/
+/dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Test artifacts
+coverage.out
+*.test
+
+# Logs
+*.log
